@@ -47,3 +47,9 @@
 pip install -r requirements.txt
 streamlit run app.py
 ```
+
+<img width="714" height="468" alt="photo_5215378710683396164_x" src="https://github.com/user-attachments/assets/379ff4b5-2ae6-4053-aa37-c1f94878804c" />
+
+
+
+
